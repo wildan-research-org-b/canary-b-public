@@ -1,1 +1,1 @@
-# canary-b-public
+CANARY-B-PUBLIC-2026
